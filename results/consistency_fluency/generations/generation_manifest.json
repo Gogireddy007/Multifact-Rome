@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "source_result_run_key": "fa4c7e4a50b7492999759e3ddad4b14aab0f36a47fb164293f6992606314dc68",
+  "rome_commit": "0874014cd9837e4365f3e6f3c71400ef11509e04",
+  "model": "gpt2-xl",
+  "model_revision": "15ea56dee5df4983c59b2538573817e1667135e2",
+  "dtype": "float32",
+  "hparams": {
+    "layers": [
+      17
+    ],
+    "fact_token": "subject_last",
+    "v_num_grad_steps": 20,
+    "v_lr": 0.5,
+    "v_loss_layer": 47,
+    "v_weight_decay": 0.5,
+    "clamp_norm_factor": 4,
+    "kl_factor": 0.0625,
+    "mom2_adjustment": true,
+    "context_template_length_params": [
+      [
+        5,
+        10
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "rewrite_module_tmp": "transformer.h.{}.mlp.c_proj",
+    "layer_module_tmp": "transformer.h.{}",
+    "mlp_module_tmp": "transformer.h.{}.mlp",
+    "attn_module_tmp": "transformer.h.{}.attn",
+    "ln_f_module": "transformer.ln_f",
+    "lm_head_module": "transformer.wte",
+    "mom2_dataset": "wikipedia",
+    "mom2_n_samples": 100000,
+    "mom2_dtype": "float32"
+  },
+  "context_templates_sha256": "1f7f604a1c1019728dd60fd86a04fedfd4b4a77cf61eeec4c4064f9b5db03158",
+  "generation_prompt_source": "CounterFact generation_prompts; all prompts for each group fact",
+  "decoding": {
+    "method": "greedy",
+    "do_sample": false,
+    "max_new_tokens": 100
+  },
+  "entropy_tokenization": "lowercased Unicode word tokens matched by TOKEN_RE; continuations only",
+  "generation_entropy": "(bigram_entropy + 2 * trigram_entropy) / 3; each continuation is a separate sequence",
+  "python": "3.11.17",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "gpu": "Tesla T4",
+  "limit_groups": 141
+}

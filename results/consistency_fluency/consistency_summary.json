@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "input_results": "/workspace/scratch/af43aafc8488/work/results_expanded",
+  "num_sequences": 282,
+  "num_groups": 141,
+  "consistency_definition": "A linked answer is retained when its saved rewrite-prompt target-new mean NLL is strictly lower than target-true mean NLL after the full edit sequence. Paraphrase retention is reported separately.",
+  "cross_edit_leakage_definition": "For a fact not yet edited, a leakage flip occurs when its rewrite prompt favors target_true at the unedited baseline but favors target_new after another linked fact is edited. NLL margin shifts are also reported; this is a prompt-level proxy, not a semantic judgment of free text.",
+  "all_linked_rewrite_answers_favor_new_count": 192,
+  "all_linked_rewrite_answers_favor_new_rate": 0.6808510638297872,
+  "all_linked_paraphrases_favor_new_count": 146,
+  "all_linked_paraphrases_favor_new_rate": 0.5177304964539007,
+  "cross_edit_unedited_rewrite_prompt_count": 420,
+  "cross_edit_baseline_prompts_favoring_old_count": 364,
+  "cross_edit_old_to_new_answer_flip_count": 103,
+  "cross_edit_old_to_new_answer_flip_rate": 0.24523809523809523,
+  "cross_edit_old_to_new_answer_flip_rate_given_baseline_favors_old": 0.28296703296703296,
+  "by_order": {
+    "forward": {
+      "num_group_orders": 141,
+      "all_linked_rewrite_answers_favor_new_count": 93,
+      "all_linked_rewrite_answers_favor_new_rate": 0.6595744680851063,
+      "all_linked_paraphrases_favor_new_count": 69,
+      "all_linked_paraphrases_favor_new_rate": 0.48936170212765956,
+      "cross_edit_prompt_opportunities": 210,
+      "baseline_prompts_favoring_old": 179,
+      "cross_edit_old_to_new_answer_flip_count": 48,
+      "cross_edit_flip_rate_given_baseline_favors_old": 0.2681564245810056
+    },
+    "reverse": {
+      "num_group_orders": 141,
+      "all_linked_rewrite_answers_favor_new_count": 99,
+      "all_linked_rewrite_answers_favor_new_rate": 0.7021276595744681,
+      "all_linked_paraphrases_favor_new_count": 77,
+      "all_linked_paraphrases_favor_new_rate": 0.5460992907801419,
+      "cross_edit_prompt_opportunities": 210,
+      "baseline_prompts_favoring_old": 185,
+      "cross_edit_old_to_new_answer_flip_count": 55,
+      "cross_edit_flip_rate_given_baseline_favors_old": 0.2972972972972973
+    }
+  },
+  "note": "These metrics use saved target likelihoods; they do not claim human-rated or free-generation logical consistency.",
+  "generated_at_utc": "2026-11-28T17:21:36.279195+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "group_id": "group_071",
+  "subject": "Bank Polska Kasa Opieki",
+  "outcome": "lost",
+  "pair_label": "related",
+  "prompt_A": "Bank Polska Kasa Opieki, that was formed in",
+  "edit_A": {
+    "case_id": 4606,
+    "relation": "P740",
+    "new": "Preston",
+    "old": "Warsaw"
+  },
+  "edit_B": {
+    "case_id": 10182,
+    "relation": "P159",
+    "new": "London",
+    "old": "Warsaw",
+    "prompt": "The headquarters of Bank Polska Kasa Opieki is in"
+  },
+  "traces": {
+    "clean": {
+      "answer": "Preston",
+      "clean_probability": 1.4292135119831073e-06,
+      "corrupted_probability": 3.855200247926405e-06,
+      "max_restored_probability": 8.34468210086925e-06,
+      "subject_last_token_peak_layer": 30,
+      "subject_last_token_effect_at_layer17": -1.501932501923875e-06
+    },
+    "after_A": {
+      "answer": "Preston",
+      "clean_probability": 0.9978444576263428,
+      "corrupted_probability": 5.084750682726735e-06,
+      "max_restored_probability": 0.9663489460945129,
+      "subject_last_token_peak_layer": 22,
+      "subject_last_token_effect_at_layer17": 0.9228764588856393
+    },
+    "after_AB": {
+      "answer": "Preston",
+      "clean_probability": 4.502887236412789e-07,
+      "corrupted_probability": 4.727369741885923e-06,
+      "max_restored_probability": 1.7460293747717515e-05,
+      "subject_last_token_peak_layer": 15,
+      "subject_last_token_effect_at_layer17": 8.581414476793725e-07
+    },
+    "after_AB_top": {
+      "answer": "London",
+      "clean_probability": 0.8287964463233948,
+      "corrupted_probability": 0.0026313327252864838,
+      "max_restored_probability": 0.8612144589424133,
+      "subject_last_token_peak_layer": 21,
+      "subject_last_token_effect_at_layer17": 0.7645822502672672
+    }
+  },
+  "max_prob_diff_vs_saved_after_A": 9.526637737011789e-07,
+  "max_prob_diff_vs_saved_after_AB": 5.501008280006658e-07
+}

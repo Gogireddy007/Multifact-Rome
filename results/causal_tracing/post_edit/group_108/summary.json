@@ -1,0 +1,56 @@
+{
+  "group_id": "group_108",
+  "subject": "Basel",
+  "outcome": "lost",
+  "pair_label": "distinct",
+  "prompt_A": "Basel is located in the continent",
+  "edit_A": {
+    "case_id": 2827,
+    "relation": "P30",
+    "new": "Asia",
+    "old": "Europe"
+  },
+  "edit_B": {
+    "case_id": 21794,
+    "relation": "P37",
+    "new": "Finnish",
+    "old": "German",
+    "prompt": "In Basel, an official language is"
+  },
+  "traces": {
+    "clean": {
+      "answer": "Asia",
+      "clean_probability": 9.025181498145685e-05,
+      "corrupted_probability": 0.00017255381681025028,
+      "max_restored_probability": 0.00024257157929241657,
+      "subject_last_token_peak_layer": 9,
+      "subject_last_token_effect_at_layer17": -0.00010006788943428546
+    },
+    "after_A": {
+      "answer": "Asia",
+      "clean_probability": 0.9983782768249512,
+      "corrupted_probability": 0.0002611820527818054,
+      "max_restored_probability": 0.992204487323761,
+      "subject_last_token_peak_layer": 20,
+      "subject_last_token_effect_at_layer17": 0.982162063854048
+    },
+    "after_AB": {
+      "answer": "Asia",
+      "clean_probability": 0.00030188963864929974,
+      "corrupted_probability": 0.00023438916832674295,
+      "max_restored_probability": 0.0024373289197683334,
+      "subject_last_token_peak_layer": 8,
+      "subject_last_token_effect_at_layer17": 0.00017818064952734858
+    },
+    "after_AB_top": {
+      "answer": "of",
+      "clean_probability": 0.8321490287780762,
+      "corrupted_probability": 0.7310497164726257,
+      "max_restored_probability": 0.9009875655174255,
+      "subject_last_token_peak_layer": 21,
+      "subject_last_token_effect_at_layer17": 0.11994248628616333
+    }
+  },
+  "max_prob_diff_vs_saved_after_A": 2.6615179501421338e-06,
+  "max_prob_diff_vs_saved_after_AB": 1.850669957073614e-06
+}
